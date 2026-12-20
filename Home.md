@@ -2,7 +2,7 @@
 
 **Iris Edition 1.3** for Minecraft Java Edition
 
-[Get Aetheris PBR on Modrinth](https://modrinth.com/shader/aetheris-pbr) · [Report a bug](https://github.com/berrabahismail2003-cloud/Aetheris-PBR-Support/issues)
+[Get Aetheris PBR on Modrinth](https://modrinth.com/shader/aetheris-pbr) · [Report a bug](https://github.com/AlukardoDev/Aetheris-PBR-Support/issues)
 
 ## Install with Iris
 
@@ -41,7 +41,7 @@ Disable the shader to check that the world displays normally. Then try **Balance
 
 ## Report a bug
 
-[Search existing issues](https://github.com/berrabahismail2003-cloud/Aetheris-PBR-Support/issues) first. If the problem is new, [open a report](https://github.com/berrabahismail2003-cloud/Aetheris-PBR-Support/issues/new) with the following details.
+[Search existing issues](https://github.com/AlukardoDev/Aetheris-PBR-Support/issues) first. If the problem is new, [open a report](https://github.com/AlukardoDev/Aetheris-PBR-Support/issues/new) with the following details.
 
 - What you expected, what happened and how to reproduce it
 - Minecraft, Iris, Sodium and Aetheris versions
